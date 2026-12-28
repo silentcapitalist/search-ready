@@ -1,5 +1,3 @@
-![search-ready: what is stopping Google and Bing from indexing your site?](docs/social-preview.png)
-
 # search-ready
 
 [![ci](https://github.com/silentcapitalist/search-ready/actions/workflows/ci.yml/badge.svg)](https://github.com/silentcapitalist/search-ready/actions/workflows/ci.yml)
